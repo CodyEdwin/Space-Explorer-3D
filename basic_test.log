@@ -1,0 +1,11 @@
+=== BASIC GRAPHICS TEST ===
+This test should display a red triangle on a dark blue background
+Press ESC to exit
+
+Starting Basic Graphics Test
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+Test failed: Unable to initialize GLFW
+java.lang.IllegalStateException: Unable to initialize GLFW
+	at com.spacegame.BasicGraphicsTest.init(BasicGraphicsTest.java:56)
+	at com.spacegame.BasicGraphicsTest.run(BasicGraphicsTest.java:47)
+	at com.spacegame.BasicTestLauncher.main(BasicTestLauncher.java:11)

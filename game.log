@@ -1,0 +1,149 @@
+[2025-11-15 21:25:33.140] [INFO] TestPhase6Complete: Starting Phase 6: 3D Rendering & Camera System Complete...
+[2025-11-15 21:25:33.147] [INFO] TestPhase6Complete: Initializing Phase 6 Complete 3D System...
+[2025-11-15 21:25:33.147] [INFO] TestPhase6Complete: Initializing GLFW...
+[2025-11-15 21:25:33.449] [INFO] TestPhase6Complete: GLFW initialized successfully. Window: 1200x800
+[2025-11-15 21:25:33.449] [INFO] TestPhase6Complete: Creating OpenGL context...
+[2025-11-15 21:25:33.523] [INFO] TestPhase6Complete: OpenGL Version: 4.6 (Compatibility Profile) Mesa 25.2.7-arch1.1
+[2025-11-15 21:25:33.523] [INFO] TestPhase6Complete: OpenGL Renderer: Mesa Intel(R) UHD Graphics 630 (CFL GT2)
+[2025-11-15 21:25:33.523] [INFO] TestPhase6Complete: OpenGL Vendor: Intel
+[2025-11-15 21:25:33.524] [INFO] TestPhase6Complete: OpenGL context created successfully
+[2025-11-15 21:25:33.524] [INFO] TestPhase6Complete: Initializing game systems...
+[2025-11-15 21:25:33.526] [INFO] InputManager: Input manager initialized
+[2025-11-15 21:25:33.526] [INFO] InputManager: Setting up input callbacks...
+[2025-11-15 21:25:33.529] [INFO] InputManager: Input manager setup complete
+[2025-11-15 21:25:33.635] [INFO] PlayerShip: Created player ship: PlayerShip
+[2025-11-15 21:25:33.667] [INFO] Starfield: 3D starfield created with 1000 stars
+[2025-11-15 21:25:33.667] [INFO] Renderer3D: Phase 6: 3D Rendering components initialized
+[2025-11-15 21:25:33.668] [INFO] Renderer3D: 3D renderer initialized with Phase 6: 3D Rendering & Camera System
+[2025-11-15 21:25:33.668] [INFO] Renderer3D: Initializing 3D rendering system...
+[2025-11-15 21:25:33.676] [INFO] Renderer3D: 3D rendering system initialized successfully
+[2025-11-15 21:25:33.679] [INFO] ShipModel: 3D ship model created successfully
+[2025-11-15 21:25:33.679] [INFO] Renderer3D: Player ship model created for Phase 6
+[2025-11-15 21:25:33.680] [INFO] TestPhase6Complete: All systems initialized successfully
+[2025-11-15 21:25:33.682] [INFO] TestPhase6Complete: Starting complete 3D game loop...
+[2025-11-15 21:25:39.473] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.485] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.501] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.518] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.535] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.551] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.568] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.584] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.602] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:39.618] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=true
+[2025-11-15 21:25:39.635] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=true
+[2025-11-15 21:25:39.651] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:39.668] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:39.684] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:39.701] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:39.718] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:39.735] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:39.751] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:39.768] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:39.784] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:39.801] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:39.818] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:39.834] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:39.851] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.868] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.884] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.901] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.918] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.934] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=true D=false
+[2025-11-15 21:25:39.951] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=true D=false
+[2025-11-15 21:25:39.968] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:39.984] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:40.001] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:40.019] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:40.035] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:40.051] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:40.068] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:40.084] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=false D=true
+[2025-11-15 21:25:40.101] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:40.119] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=true
+[2025-11-15 21:25:40.135] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=true
+[2025-11-15 21:25:40.151] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=true
+[2025-11-15 21:25:40.168] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=true
+[2025-11-15 21:25:40.184] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=true
+[2025-11-15 21:25:40.201] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=false
+[2025-11-15 21:25:40.218] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=true S=false D=false
+[2025-11-15 21:25:40.234] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.251] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.268] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.284] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.301] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.317] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.334] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.351] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.367] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.384] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=false D=false
+[2025-11-15 21:25:40.401] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=true D=false
+[2025-11-15 21:25:40.417] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=true S=true D=false
+[2025-11-15 21:25:40.434] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:40.451] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:40.467] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:40.484] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:40.501] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:40.617] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.634] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.651] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.667] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.684] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.701] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.718] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.734] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.750] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.768] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.784] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.801] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.817] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.834] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.851] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.867] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.884] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.901] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.917] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.934] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.952] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.968] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:40.984] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.001] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.017] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.034] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.051] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.068] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.085] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.102] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.119] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.134] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.151] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.168] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.185] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.201] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.218] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.234] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.251] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.268] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=true A=false S=false D=false
+[2025-11-15 21:25:41.435] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.451] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.468] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.485] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.502] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.518] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.618] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.635] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.652] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.668] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.685] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.818] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.834] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.851] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.869] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.967] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:41.985] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.001] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.018] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.035] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.052] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.069] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false
+[2025-11-15 21:25:42.085] [INFO] TestPhase6Complete: DIRECT INPUT DETECTED: W=false A=false S=true D=false

@@ -1,0 +1,514 @@
+[32m[0m[2025-11-10 01:51:33.407] [INFO] INFO: === 3D SPACE EXPLORATION GAME LAUNCHER ===[0m
+[32m[0m[2025-11-10 01:51:33.411] [INFO] INFO: Initializing game engine...[0m
+[32m[0m[2025-11-10 01:51:33.411] [INFO] INFO: Setting up GLFW window...[0m
+[32m[0m[2025-11-10 01:51:33.445] [INFO] LWJGL: Native libraries extracted to: /tmp/lwjgl-natives-1762757493411[0m
+[LWJGL] Version: 3.3.4+7
+	 OS: Linux v6.12.48-1-MANJARO
+	JRE: Linux amd64 21.0.8
+	JVM: OpenJDK 64-Bit Server VM v21.0.8+9-LTS by Eclipse Adoptium
+[LWJGL] Loading JNI library: lwjgl
+	Module: org.lwjgl
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+[LWJGL] Java 9 check intrinsics enabled
+[LWJGL] Closure Registry: ConcurrentHashMap
+[LWJGL] Loading library: jemalloc
+	Module: org.lwjgl.jemalloc
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/libjemalloc.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/libjemalloc.so
+[LWJGL] MemoryUtil allocator: JEmallocAllocator
+[LWJGL] Loading library: glfw
+	Module: org.lwjgl.glfw
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/libglfw.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/libglfw.so
+[LWJGL] Loading JNI library: lwjgl_opengl
+	Module: org.lwjgl.opengl
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl_opengl.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl_opengl.so
+[LWJGL] Loading library: libGLX.so.0
+	Module: org.lwjgl.opengl
+	libGLX.so.0 not found in org.lwjgl.librarypath=/tmp/lwjgl_reich/3.3.4+7/x64:/tmp/lwjgl-natives-1762757493411
+[LWJGL] Java 9 text decoding enabled
+	Loaded from system paths: /usr/lib/libGLX.so.0
+[LWJGL] Java 10 multiplyHigh enabled
+[32m[0m[2025-11-10 01:51:34.036] [INFO] INFO: OpenGL version: 4.6 (Core Profile) Mesa 25.2.3-arch1.2[0m
+[32m[0m[2025-11-10 01:51:34.036] [INFO] INFO: GPU: Mesa Intel(R) UHD Graphics 630 (CFL GT2)[0m
+[32m[0m[2025-11-10 01:51:34.037] [INFO] INFO: Vendor: Intel[0m
+[32m[0m[2025-11-10 01:51:34.038] [INFO] AssetManager: Asset manager initialized with advanced caching[0m
+[32m[0m[2025-11-10 01:51:34.039] [INFO] AssetManager: Starting comprehensive asset loading...[0m
+[32m[0m[2025-11-10 01:51:34.039] [INFO] AssetManager: Loading shader programs...[0m
+[31m[0m[2025-11-10 01:51:34.067] [ERROR] Shader: Shader compilation failed: main (VERTEX_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.068] [ERROR] Shader: Compile log: 0:27(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.068] [ERROR] Shader: Source:
+#version 410 core
+layout (location = 0) in vec3 aPos;
+layout (location = 1) in vec3 aNormal;
+layout (location = 2) in vec2 aTexCoord;
+
+uniform mat4 model;
+uniform mat4 view;
+uniform mat4 projection;
+uniform vec3 lightPos;
+uniform vec3 viewPos;
+uniform vec3 lightColor;
+uniform vec3 objectColor;
+uniform float ambientStrength;
+uniform float specularStrength;
+uniform float shininess;
+uniform float transparency;
+uniform bool useLighting;
+uniform bool useTexture;
+uniform bool useEmission;
+uniform vec3 emissionColor;
+
+out vec3 FragPos;
+out vec3 Normal;
+out vec2 TexCoord;
+out vec3 LightingColor;
+out float Transparency;
+flat out bool UseTexture;
+
+void main() {
+    gl_Position = projection * view * model * vec4(aPos, 1.0);
+    FragPos = (model * vec4(aPos, 1.0)).xyz;
+    Normal = mat3(transpose(inverse(model))) * aNormal;
+    TexCoord = aTexCoord;
+    Transparency = transparency;
+    UseTexture = useTexture;
+
+    // Lighting calculation
+    vec3 ambient = ambientStrength * lightColor;
+
+    vec3 norm = normalize(Normal);
+    vec3 lightDir = normalize(lightPos - FragPos);
+    float diff = max(dot(norm, lightDir), 0.0);
+    vec3 diffuse = diff * lightColor;
+
+    vec3 viewDir = normalize(viewPos - FragPos);
+    vec3 reflectDir = reflect(-lightDir, norm);
+    float spec = pow(max(dot(viewDir, reflectDir), 0.0), shininess);
+    vec3 specular = specularStrength * spec * lightColor;
+
+    if (useLighting) {
+        LightingColor = ambient + diffuse + specular;
+    } else {
+        LightingColor = vec3(1.0);
+    }
+
+    if (useEmission) {
+        LightingColor += emissionColor;
+    }
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.072] [ERROR] Shader: Shader compilation failed: main (FRAGMENT_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.072] [ERROR] Shader: Compile log: 0:9(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.072] [ERROR] Shader: Source:
+#version 410 core
+out vec4 FragColor;
+
+in vec3 FragPos;
+in vec3 Normal;
+in vec2 TexCoord;
+in vec3 LightingColor;
+in float Transparency;
+flat in bool UseTexture;
+
+uniform sampler2D texture1;
+uniform vec3 objectColor;
+uniform bool useTransparency;
+
+void main() {
+    vec4 texColor = UseTexture ? texture(texture1, TexCoord) : vec4(objectColor, 1.0);
+    vec4 finalColor = vec4(texColor.rgb * LightingColor, texColor.a);
+
+    if (useTransparency) {
+        if (finalColor.a < 0.1) {
+            discard;
+        }
+    }
+
+    FragColor = finalColor;
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.073] [ERROR] Shader: Program linking failed: main[0m
+[31m[0m[2025-11-10 01:51:34.073] [ERROR] Shader: Link log: error: no shaders attached to the program
+[0m
+[31m[0m[2025-11-10 01:51:34.074] [ERROR] Shader: Shader compilation failed: particle (VERTEX_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.074] [ERROR] Shader: Compile log: 0:27(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.074] [ERROR] Shader: Source:
+#version 410 core
+layout (location = 0) in vec3 aPos;
+layout (location = 1) in vec3 aNormal;
+layout (location = 2) in vec2 aTexCoord;
+
+uniform mat4 model;
+uniform mat4 view;
+uniform mat4 projection;
+uniform vec3 lightPos;
+uniform vec3 viewPos;
+uniform vec3 lightColor;
+uniform vec3 objectColor;
+uniform float ambientStrength;
+uniform float specularStrength;
+uniform float shininess;
+uniform float transparency;
+uniform bool useLighting;
+uniform bool useTexture;
+uniform bool useEmission;
+uniform vec3 emissionColor;
+
+out vec3 FragPos;
+out vec3 Normal;
+out vec2 TexCoord;
+out vec3 LightingColor;
+out float Transparency;
+flat out bool UseTexture;
+
+void main() {
+    gl_Position = projection * view * model * vec4(aPos, 1.0);
+    FragPos = (model * vec4(aPos, 1.0)).xyz;
+    Normal = mat3(transpose(inverse(model))) * aNormal;
+    TexCoord = aTexCoord;
+    Transparency = transparency;
+    UseTexture = useTexture;
+
+    // Lighting calculation
+    vec3 ambient = ambientStrength * lightColor;
+
+    vec3 norm = normalize(Normal);
+    vec3 lightDir = normalize(lightPos - FragPos);
+    float diff = max(dot(norm, lightDir), 0.0);
+    vec3 diffuse = diff * lightColor;
+
+    vec3 viewDir = normalize(viewPos - FragPos);
+    vec3 reflectDir = reflect(-lightDir, norm);
+    float spec = pow(max(dot(viewDir, reflectDir), 0.0), shininess);
+    vec3 specular = specularStrength * spec * lightColor;
+
+    if (useLighting) {
+        LightingColor = ambient + diffuse + specular;
+    } else {
+        LightingColor = vec3(1.0);
+    }
+
+    if (useEmission) {
+        LightingColor += emissionColor;
+    }
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.075] [ERROR] Shader: Shader compilation failed: particle (FRAGMENT_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.075] [ERROR] Shader: Compile log: 0:9(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.075] [ERROR] Shader: Source:
+#version 410 core
+out vec4 FragColor;
+
+in vec3 FragPos;
+in vec3 Normal;
+in vec2 TexCoord;
+in vec3 LightingColor;
+in float Transparency;
+flat in bool UseTexture;
+
+uniform sampler2D texture1;
+uniform vec3 objectColor;
+uniform bool useTransparency;
+
+void main() {
+    vec4 texColor = UseTexture ? texture(texture1, TexCoord) : vec4(objectColor, 1.0);
+    vec4 finalColor = vec4(texColor.rgb * LightingColor, texColor.a);
+
+    if (useTransparency) {
+        if (finalColor.a < 0.1) {
+            discard;
+        }
+    }
+
+    FragColor = finalColor;
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.075] [ERROR] Shader: Program linking failed: particle[0m
+[31m[0m[2025-11-10 01:51:34.075] [ERROR] Shader: Link log: error: no shaders attached to the program
+[0m
+[31m[0m[2025-11-10 01:51:34.076] [ERROR] Shader: Shader compilation failed: ui (VERTEX_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.076] [ERROR] Shader: Compile log: 0:27(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.077] [ERROR] Shader: Source:
+#version 410 core
+layout (location = 0) in vec3 aPos;
+layout (location = 1) in vec3 aNormal;
+layout (location = 2) in vec2 aTexCoord;
+
+uniform mat4 model;
+uniform mat4 view;
+uniform mat4 projection;
+uniform vec3 lightPos;
+uniform vec3 viewPos;
+uniform vec3 lightColor;
+uniform vec3 objectColor;
+uniform float ambientStrength;
+uniform float specularStrength;
+uniform float shininess;
+uniform float transparency;
+uniform bool useLighting;
+uniform bool useTexture;
+uniform bool useEmission;
+uniform vec3 emissionColor;
+
+out vec3 FragPos;
+out vec3 Normal;
+out vec2 TexCoord;
+out vec3 LightingColor;
+out float Transparency;
+flat out bool UseTexture;
+
+void main() {
+    gl_Position = projection * view * model * vec4(aPos, 1.0);
+    FragPos = (model * vec4(aPos, 1.0)).xyz;
+    Normal = mat3(transpose(inverse(model))) * aNormal;
+    TexCoord = aTexCoord;
+    Transparency = transparency;
+    UseTexture = useTexture;
+
+    // Lighting calculation
+    vec3 ambient = ambientStrength * lightColor;
+
+    vec3 norm = normalize(Normal);
+    vec3 lightDir = normalize(lightPos - FragPos);
+    float diff = max(dot(norm, lightDir), 0.0);
+    vec3 diffuse = diff * lightColor;
+
+    vec3 viewDir = normalize(viewPos - FragPos);
+    vec3 reflectDir = reflect(-lightDir, norm);
+    float spec = pow(max(dot(viewDir, reflectDir), 0.0), shininess);
+    vec3 specular = specularStrength * spec * lightColor;
+
+    if (useLighting) {
+        LightingColor = ambient + diffuse + specular;
+    } else {
+        LightingColor = vec3(1.0);
+    }
+
+    if (useEmission) {
+        LightingColor += emissionColor;
+    }
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.077] [ERROR] Shader: Shader compilation failed: ui (FRAGMENT_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.077] [ERROR] Shader: Compile log: 0:9(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.077] [ERROR] Shader: Source:
+#version 410 core
+out vec4 FragColor;
+
+in vec3 FragPos;
+in vec3 Normal;
+in vec2 TexCoord;
+in vec3 LightingColor;
+in float Transparency;
+flat in bool UseTexture;
+
+uniform sampler2D texture1;
+uniform vec3 objectColor;
+uniform bool useTransparency;
+
+void main() {
+    vec4 texColor = UseTexture ? texture(texture1, TexCoord) : vec4(objectColor, 1.0);
+    vec4 finalColor = vec4(texColor.rgb * LightingColor, texColor.a);
+
+    if (useTransparency) {
+        if (finalColor.a < 0.1) {
+            discard;
+        }
+    }
+
+    FragColor = finalColor;
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.078] [ERROR] Shader: Program linking failed: ui[0m
+[31m[0m[2025-11-10 01:51:34.078] [ERROR] Shader: Link log: error: no shaders attached to the program
+[0m
+[31m[0m[2025-11-10 01:51:34.079] [ERROR] Shader: Shader compilation failed: skybox (VERTEX_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.079] [ERROR] Shader: Compile log: 0:27(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.079] [ERROR] Shader: Source:
+#version 410 core
+layout (location = 0) in vec3 aPos;
+layout (location = 1) in vec3 aNormal;
+layout (location = 2) in vec2 aTexCoord;
+
+uniform mat4 model;
+uniform mat4 view;
+uniform mat4 projection;
+uniform vec3 lightPos;
+uniform vec3 viewPos;
+uniform vec3 lightColor;
+uniform vec3 objectColor;
+uniform float ambientStrength;
+uniform float specularStrength;
+uniform float shininess;
+uniform float transparency;
+uniform bool useLighting;
+uniform bool useTexture;
+uniform bool useEmission;
+uniform vec3 emissionColor;
+
+out vec3 FragPos;
+out vec3 Normal;
+out vec2 TexCoord;
+out vec3 LightingColor;
+out float Transparency;
+flat out bool UseTexture;
+
+void main() {
+    gl_Position = projection * view * model * vec4(aPos, 1.0);
+    FragPos = (model * vec4(aPos, 1.0)).xyz;
+    Normal = mat3(transpose(inverse(model))) * aNormal;
+    TexCoord = aTexCoord;
+    Transparency = transparency;
+    UseTexture = useTexture;
+
+    // Lighting calculation
+    vec3 ambient = ambientStrength * lightColor;
+
+    vec3 norm = normalize(Normal);
+    vec3 lightDir = normalize(lightPos - FragPos);
+    float diff = max(dot(norm, lightDir), 0.0);
+    vec3 diffuse = diff * lightColor;
+
+    vec3 viewDir = normalize(viewPos - FragPos);
+    vec3 reflectDir = reflect(-lightDir, norm);
+    float spec = pow(max(dot(viewDir, reflectDir), 0.0), shininess);
+    vec3 specular = specularStrength * spec * lightColor;
+
+    if (useLighting) {
+        LightingColor = ambient + diffuse + specular;
+    } else {
+        LightingColor = vec3(1.0);
+    }
+
+    if (useEmission) {
+        LightingColor += emissionColor;
+    }
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.080] [ERROR] Shader: Shader compilation failed: skybox (FRAGMENT_SHADER)[0m
+[31m[0m[2025-11-10 01:51:34.080] [ERROR] Shader: Compile log: 0:9(1): error: illegal type for a varying variable
+[0m
+[31m[0m[2025-11-10 01:51:34.080] [ERROR] Shader: Source:
+#version 410 core
+out vec4 FragColor;
+
+in vec3 FragPos;
+in vec3 Normal;
+in vec2 TexCoord;
+in vec3 LightingColor;
+in float Transparency;
+flat in bool UseTexture;
+
+uniform sampler2D texture1;
+uniform vec3 objectColor;
+uniform bool useTransparency;
+
+void main() {
+    vec4 texColor = UseTexture ? texture(texture1, TexCoord) : vec4(objectColor, 1.0);
+    vec4 finalColor = vec4(texColor.rgb * LightingColor, texColor.a);
+
+    if (useTransparency) {
+        if (finalColor.a < 0.1) {
+            discard;
+        }
+    }
+
+    FragColor = finalColor;
+}
+[0m
+[31m[0m[2025-11-10 01:51:34.080] [ERROR] Shader: Program linking failed: skybox[0m
+[31m[0m[2025-11-10 01:51:34.080] [ERROR] Shader: Link log: error: no shaders attached to the program
+[0m
+[32m[0m[2025-11-10 01:51:34.080] [INFO] AssetManager: Loading materials...[0m
+[32m[0m[2025-11-10 01:51:34.085] [INFO] AssetManager: Loading 3D models...[0m
+[32m[0m[2025-11-10 01:51:34.121] [INFO] AssetManager: Loading textures...[0m
+[32m[0m[2025-11-10 01:51:34.165] [INFO] AssetManager: Loading sound effects...[0m
+[32m[0m[2025-11-10 01:51:34.175] [INFO] AssetManager: Loading music tracks...[0m
+[32m[0m[2025-11-10 01:51:34.278] [INFO] AssetManager: Loading text assets...[0m
+[32m[0m[2025-11-10 01:51:34.278] [INFO] AssetManager: Loading configuration files...[0m
+[32m[0m[2025-11-10 01:51:34.278] [INFO] AssetManager: Loading game data...[0m
+[32m[0m[2025-11-10 01:51:34.279] [INFO] AssetManager: Creating procedural assets...[0m
+[32m[0m[2025-11-10 01:51:34.279] [INFO] AssetManager: Procedural assets created successfully[0m
+[32m[0m[2025-11-10 01:51:34.280] [INFO] AssetManager: Asset loading complete: 49 loaded, 0 failed, 240.34ms[0m
+[32m[0m[2025-11-10 01:51:34.280] [INFO] AssetManager: Estimated asset memory usage: 1.84 MB[0m
+[32m[0m[2025-11-10 01:51:34.286] [INFO] GameEngine: Initializing core game systems...[0m
+[32m[0m[2025-11-10 01:51:34.286] [INFO] GameEngine: Starting game engine initialization...[0m
+[32m[0m[2025-11-10 01:51:34.286] [INFO] GameEngine: Initializing 3D renderer...[0m
+[32m[0m[2025-11-10 01:51:34.305] [INFO] Renderer3D: 3D renderer initialized with advanced features[0m
+[32m[0m[2025-11-10 01:51:34.306] [INFO] Renderer3D: Initializing 3D rendering system...[0m
+[32m[0m[2025-11-10 01:51:34.308] [INFO] Renderer3D: 3D rendering system initialized successfully[0m
+[32m[0m[2025-11-10 01:51:34.380] [INFO] GameEngine: Initializing audio engine...[0m
+[32m[0m[2025-11-10 01:51:34.381] [INFO] AudioEngine: Initializing audio engine[0m
+[32m[0m[2025-11-10 01:51:34.381] [INFO] AudioEngine: Loading sound: laser from sounds/laser.wav[0m
+[32m[0m[2025-11-10 01:51:34.382] [INFO] AudioEngine: Loading sound: explosion from sounds/explosion.wav[0m
+[32m[0m[2025-11-10 01:51:34.382] [INFO] AudioEngine: Loading sound: engine from sounds/engine.wav[0m
+[32m[0m[2025-11-10 01:51:34.382] [INFO] AudioEngine: Loading music: background from music/space_theme.ogg[0m
+[32m[0m[2025-11-10 01:51:34.382] [INFO] GameEngine: Audio engine initialized successfully[0m
+[32m[0m[2025-11-10 01:51:34.382] [INFO] GameEngine: Initializing physics engine...[0m
+[32m[0m[2025-11-10 01:51:34.383] [INFO] PhysicsEngine: Initializing physics engine[0m
+[32m[0m[2025-11-10 01:51:34.385] [INFO] GameEngine: Physics engine initialized[0m
+[32m[0m[2025-11-10 01:51:34.385] [INFO] GameEngine: Initializing input manager...[0m
+[32m[0m[2025-11-10 01:51:34.388] [INFO] InputManager: Input manager initialized[0m
+[32m[0m[2025-11-10 01:51:34.388] [INFO] InputManager: Setting up input callbacks...[0m
+[32m[0m[2025-11-10 01:51:34.393] [INFO] InputManager: Input manager setup complete[0m
+[32m[0m[2025-11-10 01:51:34.393] [INFO] GameEngine: Input manager initialized[0m
+[32m[0m[2025-11-10 01:51:34.393] [INFO] GameEngine: Initializing UI manager...[0m
+[32m[0m[2025-11-10 01:51:34.395] [INFO] UIManager: Initializing UI manager with resolution: 0x0[0m
+[32m[0m[2025-11-10 01:51:34.396] [INFO] GameEngine: UI manager initialized[0m
+[32m[0m[2025-11-10 01:51:34.396] [INFO] GameEngine: Initializing game state manager...[0m
+[32m[0m[2025-11-10 01:51:34.397] [INFO] GameStateManager: GameStateManager initialized[0m
+[32m[0m[2025-11-10 01:51:34.398] [INFO] GameStateManager: State changed to: MainMenuState[0m
+[32m[0m[2025-11-10 01:51:34.399] [INFO] GameEngine: Game state manager initialized[0m
+[32m[0m[2025-11-10 01:51:34.399] [INFO] GameEngine: Initializing game world...[0m
+[32m[0m[2025-11-10 01:51:34.402] [INFO] GameEngine: Game world initialized[0m
+[32m[0m[2025-11-10 01:51:34.402] [INFO] GameEngine: Initializing player...[0m
+[32m[0m[2025-11-10 01:51:34.406] [INFO] Player: Created player: Player[0m
+[32m[0m[2025-11-10 01:51:34.406] [INFO] GameEngine: Player initialized[0m
+[32m[0m[2025-11-10 01:51:34.406] [INFO] GameEngine: Initializing enemies...[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] Enemy: Created enemy: Enemy_971[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] Enemy: Created enemy: Enemy_538[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] Enemy: Created enemy: Enemy_2[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] Enemy: Created enemy: Enemy_436[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] Enemy: Created enemy: Enemy_713[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] GameEngine: Enemies initialized[0m
+[32m[0m[2025-11-10 01:51:34.410] [INFO] GameEngine: Initializing space environment...[0m
+[32m[0m[2025-11-10 01:51:34.411] [INFO] GameEngine: Space environment initialized[0m
+[32m[0m[2025-11-10 01:51:34.412] [INFO] GameEngine: Initializing particle system...[0m
+[32m[0m[2025-11-10 01:51:34.412] [INFO] GameEngine: Particle system initialized[0m
+[32m[0m[2025-11-10 01:51:34.412] [INFO] GameEngine: Game engine initialization complete![0m
+[32m[0m[2025-11-10 01:51:34.417] [INFO] INFO: Game initialization complete![0m
+[32m[0m[2025-11-10 01:51:34.417] [INFO] INFO: Starting main game loop...[0m
+[32m[0m[2025-11-10 01:51:34.425] [INFO] INFO: Window resized to: 1920x1015[0m
+[32m[0m[2025-11-10 01:51:34.425] [INFO] UIManager: UI manager resized to: 1920x1015[0m
+[32m[0m[2025-11-10 01:51:35.426] [INFO] INFO: FPS: 65[0m
+[32m[0m[2025-11-10 01:51:36.427] [INFO] INFO: FPS: 60[0m
+[32m[0m[2025-11-10 01:51:37.428] [INFO] INFO: FPS: 60[0m
+[32m[0m[2025-11-10 01:51:37.978] [INFO] INFO: Main game loop ended[0m
+[32m[0m[2025-11-10 01:51:37.978] [INFO] INFO: Cleaning up resources...[0m
+[32m[0m[2025-11-10 01:51:37.978] [INFO] GameEngine: Cleaning up game engine...[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] GameStateManager: Cleaning up GameStateManager[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] UIManager: Cleaning up UI manager[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] PhysicsEngine: Cleaning up physics engine[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] AudioEngine: Cleaning up audio engine[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] Renderer3D: Cleaning up 3D renderer...[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] Renderer3D: 3D renderer cleanup complete[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] GameEngine: Game engine cleanup complete[0m
+[32m[0m[2025-11-10 01:51:37.979] [INFO] AssetManager: Cleaning up assets...[0m
+[32m[0m[2025-11-10 01:51:37.980] [INFO] AssetManager: Asset cleanup complete[0m
+[32m[0m[2025-11-10 01:51:38.029] [INFO] LWJGL: Cleaned up native libraries from: /tmp/lwjgl-natives-1762757493411[0m
+[32m[0m[2025-11-10 01:51:38.029] [INFO] INFO: Cleanup complete. Game ended successfully.[0m

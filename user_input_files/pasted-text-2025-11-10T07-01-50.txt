@@ -1,0 +1,127 @@
+[32m[0m[2025-11-10 02:01:13.708] [INFO] INFO: === 3D SPACE EXPLORATION GAME LAUNCHER ===[0m
+[32m[0m[2025-11-10 02:01:13.712] [INFO] INFO: Initializing game engine...[0m
+[32m[0m[2025-11-10 02:01:13.712] [INFO] INFO: Setting up GLFW window...[0m
+[32m[0m[2025-11-10 02:01:13.746] [INFO] LWJGL: Native libraries extracted to: /tmp/lwjgl-natives-1762758073712[0m
+[LWJGL] Version: 3.3.4+7
+	 OS: Linux v6.12.48-1-MANJARO
+	JRE: Linux amd64 21.0.8
+	JVM: OpenJDK 64-Bit Server VM v21.0.8+9-LTS by Eclipse Adoptium
+[LWJGL] Loading JNI library: lwjgl
+	Module: org.lwjgl
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl.so
+[LWJGL] Java 9 check intrinsics enabled
+[LWJGL] Closure Registry: ConcurrentHashMap
+[LWJGL] Loading library: jemalloc
+	Module: org.lwjgl.jemalloc
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/libjemalloc.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/libjemalloc.so
+[LWJGL] MemoryUtil allocator: JEmallocAllocator
+[LWJGL] Loading library: glfw
+	Module: org.lwjgl.glfw
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/libglfw.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/libglfw.so
+[LWJGL] Loading JNI library: lwjgl_opengl
+	Module: org.lwjgl.opengl
+	Using SharedLibraryLoader...
+	Found at: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl_opengl.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_reich/3.3.4+7/x64/liblwjgl_opengl.so
+[LWJGL] Loading library: libGLX.so.0
+	Module: org.lwjgl.opengl
+	libGLX.so.0 not found in org.lwjgl.librarypath=/tmp/lwjgl_reich/3.3.4+7/x64:/tmp/lwjgl-natives-1762758073712
+[LWJGL] Java 9 text decoding enabled
+	Loaded from system paths: /usr/lib/libGLX.so.0
+[LWJGL] Java 10 multiplyHigh enabled
+[32m[0m[2025-11-10 02:01:14.300] [INFO] INFO: OpenGL version: 4.6 (Core Profile) Mesa 25.2.3-arch1.2[0m
+[32m[0m[2025-11-10 02:01:14.301] [INFO] INFO: GPU: Mesa Intel(R) UHD Graphics 630 (CFL GT2)[0m
+[32m[0m[2025-11-10 02:01:14.301] [INFO] INFO: Vendor: Intel[0m
+[32m[0m[2025-11-10 02:01:14.303] [INFO] AssetManager: Asset manager initialized with advanced caching[0m
+[32m[0m[2025-11-10 02:01:14.303] [INFO] AssetManager: Starting comprehensive asset loading...[0m
+[32m[0m[2025-11-10 02:01:14.303] [INFO] AssetManager: Loading shader programs...[0m
+[32m[0m[2025-11-10 02:01:14.333] [INFO] Shader: Shader program linked successfully: main[0m
+[32m[0m[2025-11-10 02:01:14.335] [INFO] Shader: Shader program linked successfully: particle[0m
+[32m[0m[2025-11-10 02:01:14.337] [INFO] Shader: Shader program linked successfully: ui[0m
+[32m[0m[2025-11-10 02:01:14.339] [INFO] Shader: Shader program linked successfully: skybox[0m
+[32m[0m[2025-11-10 02:01:14.340] [INFO] AssetManager: Loading materials...[0m
+[32m[0m[2025-11-10 02:01:14.345] [INFO] AssetManager: Loading 3D models...[0m
+[32m[0m[2025-11-10 02:01:14.381] [INFO] AssetManager: Loading textures...[0m
+[32m[0m[2025-11-10 02:01:14.432] [INFO] AssetManager: Loading sound effects...[0m
+[32m[0m[2025-11-10 02:01:14.442] [INFO] AssetManager: Loading music tracks...[0m
+[32m[0m[2025-11-10 02:01:14.544] [INFO] AssetManager: Loading text assets...[0m
+[32m[0m[2025-11-10 02:01:14.545] [INFO] AssetManager: Loading configuration files...[0m
+[32m[0m[2025-11-10 02:01:14.545] [INFO] AssetManager: Loading game data...[0m
+[32m[0m[2025-11-10 02:01:14.545] [INFO] AssetManager: Creating procedural assets...[0m
+[32m[0m[2025-11-10 02:01:14.546] [INFO] AssetManager: Procedural assets created successfully[0m
+[32m[0m[2025-11-10 02:01:14.546] [INFO] AssetManager: Asset loading complete: 49 loaded, 0 failed, 242.83ms[0m
+[32m[0m[2025-11-10 02:01:14.547] [INFO] AssetManager: Estimated asset memory usage: 1.84 MB[0m
+[32m[0m[2025-11-10 02:01:14.551] [INFO] GameEngine: Initializing core game systems...[0m
+[32m[0m[2025-11-10 02:01:14.552] [INFO] GameEngine: Starting game engine initialization...[0m
+[32m[0m[2025-11-10 02:01:14.552] [INFO] GameEngine: Initializing 3D renderer...[0m
+[32m[0m[2025-11-10 02:01:14.572] [INFO] Renderer3D: 3D renderer initialized with advanced features[0m
+[32m[0m[2025-11-10 02:01:14.572] [INFO] Renderer3D: Initializing 3D rendering system...[0m
+[32m[0m[2025-11-10 02:01:14.574] [INFO] Renderer3D: 3D rendering system initialized successfully[0m
+[32m[0m[2025-11-10 02:01:14.639] [INFO] GameEngine: Initializing audio engine...[0m
+[32m[0m[2025-11-10 02:01:14.640] [INFO] AudioEngine: Initializing audio engine[0m
+[32m[0m[2025-11-10 02:01:14.640] [INFO] AudioEngine: Loading sound: laser from sounds/laser.wav[0m
+[32m[0m[2025-11-10 02:01:14.640] [INFO] AudioEngine: Loading sound: explosion from sounds/explosion.wav[0m
+[32m[0m[2025-11-10 02:01:14.640] [INFO] AudioEngine: Loading sound: engine from sounds/engine.wav[0m
+[32m[0m[2025-11-10 02:01:14.641] [INFO] AudioEngine: Loading music: background from music/space_theme.ogg[0m
+[32m[0m[2025-11-10 02:01:14.641] [INFO] GameEngine: Audio engine initialized successfully[0m
+[32m[0m[2025-11-10 02:01:14.641] [INFO] GameEngine: Initializing physics engine...[0m
+[32m[0m[2025-11-10 02:01:14.642] [INFO] PhysicsEngine: Initializing physics engine[0m
+[32m[0m[2025-11-10 02:01:14.644] [INFO] GameEngine: Physics engine initialized[0m
+[32m[0m[2025-11-10 02:01:14.644] [INFO] GameEngine: Initializing input manager...[0m
+[32m[0m[2025-11-10 02:01:14.647] [INFO] InputManager: Input manager initialized[0m
+[32m[0m[2025-11-10 02:01:14.647] [INFO] InputManager: Setting up input callbacks...[0m
+[32m[0m[2025-11-10 02:01:14.651] [INFO] InputManager: Input manager setup complete[0m
+[32m[0m[2025-11-10 02:01:14.651] [INFO] GameEngine: Input manager initialized[0m
+[32m[0m[2025-11-10 02:01:14.651] [INFO] GameEngine: Initializing UI manager...[0m
+[32m[0m[2025-11-10 02:01:14.653] [INFO] UIManager: Initializing UI manager with resolution: 0x0[0m
+[32m[0m[2025-11-10 02:01:14.653] [INFO] GameEngine: UI manager initialized[0m
+[32m[0m[2025-11-10 02:01:14.653] [INFO] GameEngine: Initializing game state manager...[0m
+[32m[0m[2025-11-10 02:01:14.656] [INFO] GameStateManager: GameStateManager initialized[0m
+[32m[0m[2025-11-10 02:01:14.656] [INFO] GameStateManager: State changed to: MainMenuState[0m
+[32m[0m[2025-11-10 02:01:14.657] [INFO] GameEngine: Game state manager initialized[0m
+[32m[0m[2025-11-10 02:01:14.657] [INFO] GameEngine: Initializing game world...[0m
+[32m[0m[2025-11-10 02:01:14.660] [INFO] GameEngine: Game world initialized[0m
+[32m[0m[2025-11-10 02:01:14.661] [INFO] GameEngine: Initializing player...[0m
+[32m[0m[2025-11-10 02:01:14.663] [INFO] Player: Created player: Player[0m
+[32m[0m[2025-11-10 02:01:14.663] [INFO] GameEngine: Player initialized[0m
+[32m[0m[2025-11-10 02:01:14.664] [INFO] GameEngine: Initializing enemies...[0m
+[32m[0m[2025-11-10 02:01:14.667] [INFO] Enemy: Created enemy: Enemy_685[0m
+[32m[0m[2025-11-10 02:01:14.667] [INFO] Enemy: Created enemy: Enemy_658[0m
+[32m[0m[2025-11-10 02:01:14.667] [INFO] Enemy: Created enemy: Enemy_800[0m
+[32m[0m[2025-11-10 02:01:14.667] [INFO] Enemy: Created enemy: Enemy_665[0m
+[32m[0m[2025-11-10 02:01:14.667] [INFO] Enemy: Created enemy: Enemy_754[0m
+[32m[0m[2025-11-10 02:01:14.668] [INFO] GameEngine: Enemies initialized[0m
+[32m[0m[2025-11-10 02:01:14.668] [INFO] GameEngine: Initializing space environment...[0m
+[32m[0m[2025-11-10 02:01:14.669] [INFO] GameEngine: Space environment initialized[0m
+[32m[0m[2025-11-10 02:01:14.669] [INFO] GameEngine: Initializing particle system...[0m
+[32m[0m[2025-11-10 02:01:14.669] [INFO] GameEngine: Particle system initialized[0m
+[32m[0m[2025-11-10 02:01:14.669] [INFO] GameEngine: Game engine initialization complete![0m
+[32m[0m[2025-11-10 02:01:14.674] [INFO] INFO: Game initialization complete![0m
+[32m[0m[2025-11-10 02:01:14.674] [INFO] INFO: Starting main game loop...[0m
+[32m[0m[2025-11-10 02:01:14.680] [INFO] INFO: Window resized to: 1920x1015[0m
+[32m[0m[2025-11-10 02:01:14.680] [INFO] UIManager: UI manager resized to: 1920x1015[0m
+[32m[0m[2025-11-10 02:01:15.686] [INFO] INFO: FPS: 64[0m
+[32m[0m[2025-11-10 02:01:16.688] [INFO] INFO: FPS: 60[0m
+[32m[0m[2025-11-10 02:01:17.689] [INFO] INFO: FPS: 60[0m
+[32m[0m[2025-11-10 02:01:18.690] [INFO] INFO: FPS: 60[0m
+[32m[0m[2025-11-10 02:01:18.890] [INFO] INFO: Main game loop ended[0m
+[32m[0m[2025-11-10 02:01:18.890] [INFO] INFO: Cleaning up resources...[0m
+[32m[0m[2025-11-10 02:01:18.890] [INFO] GameEngine: Cleaning up game engine...[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] GameStateManager: Cleaning up GameStateManager[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] UIManager: Cleaning up UI manager[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] PhysicsEngine: Cleaning up physics engine[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] AudioEngine: Cleaning up audio engine[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] Renderer3D: Cleaning up 3D renderer...[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] Renderer3D: 3D renderer cleanup complete[0m
+[32m[0m[2025-11-10 02:01:18.891] [INFO] GameEngine: Game engine cleanup complete[0m
+[32m[0m[2025-11-10 02:01:18.892] [INFO] AssetManager: Cleaning up assets...[0m
+[32m[0m[2025-11-10 02:01:18.892] [INFO] AssetManager: Asset cleanup complete[0m
+[32m[0m[2025-11-10 02:01:18.927] [INFO] LWJGL: Cleaned up native libraries from: /tmp/lwjgl-natives-1762758073712[0m
+[32m[0m[2025-11-10 02:01:18.927] [INFO] INFO: Cleanup complete. Game ended successfully.[0m

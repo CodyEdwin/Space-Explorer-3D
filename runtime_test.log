@@ -1,0 +1,42 @@
+[32m[0m[2025-11-14 08:44:55.925] [INFO] INFO: === 3D SPACE EXPLORATION GAME LAUNCHER ===[0m
+[32m[0m[2025-11-14 08:44:55.928] [INFO] INFO: Initializing game engine...[0m
+[32m[0m[2025-11-14 08:44:55.928] [INFO] INFO: Setting up GLFW window...[0m
+[32m[0m[2025-11-14 08:44:55.935] [INFO] LWJGL: Detected Linux - extracting Linux native libraries[0m
+[32m[0m[2025-11-14 08:44:55.992] [INFO] LWJGL: Native libraries extracted to: /tmp/lwjgl-natives-1763109895930[0m
+[LWJGL] Version: 3.3.4-snapshot
+	 OS: Linux v5.10.134-18.al8.x86_64
+	JRE: Linux amd64 17.0.17
+	JVM: OpenJDK 64-Bit Server VM v17.0.17+10-Debian-1deb12u1 by Debian
+[LWJGL] Loading JNI library: lwjgl
+	Module: org.lwjgl
+	Using SharedLibraryLoader...
+	Extracting: file:/workspace/Space%20Explorer%203D%20-%20Clean/target/3d-space-explorer-4.0.0.jar!/linux/x64/org/lwjgl/liblwjgl.so
+	        to: /tmp/lwjgl_root/3.3.4-snapshot/x64/liblwjgl.so
+	Found at: /tmp/lwjgl_root/3.3.4-snapshot/x64/liblwjgl.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_root/3.3.4-snapshot/x64/liblwjgl.so
+[LWJGL] Closure Registry: ConcurrentHashMap
+[LWJGL] Loading library: jemalloc
+	Module: org.lwjgl.jemalloc
+	Using SharedLibraryLoader...
+	Extracting: file:/workspace/Space%20Explorer%203D%20-%20Clean/target/3d-space-explorer-4.0.0.jar!/linux/x64/org/lwjgl/jemalloc/libjemalloc.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_root/3.3.4-snapshot/x64/libjemalloc.so
+[LWJGL] MemoryUtil allocator: JEmallocAllocator
+[LWJGL] Loading library: glfw
+	Module: org.lwjgl.glfw
+	Using SharedLibraryLoader...
+	Extracting: file:/workspace/Space%20Explorer%203D%20-%20Clean/target/3d-space-explorer-4.0.0.jar!/linux/x64/org/lwjgl/glfw/libglfw.so
+	Loaded from org.lwjgl.librarypath: /tmp/lwjgl_root/3.3.4-snapshot/x64/libglfw.so
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+[LWJGL] GLFW_PLATFORM_UNAVAILABLE error
+	Description : Failed to detect any supported platform
+	Stacktrace  :
+		org.lwjgl.glfw.GLFW.glfwInit(GLFW.java:1109)
+		com.spacegame.SpaceGameLauncher.init(SpaceGameLauncher.java:179)
+		com.spacegame.SpaceGameLauncher.main(SpaceGameLauncher.java:155)
+[31m[0m[2025-11-14 08:44:56.190] [ERROR] SpaceGameLauncher: Critical error during game execution: Unable to initialize GLFW[0m
+java.lang.IllegalStateException: Unable to initialize GLFW
+	at com.spacegame.SpaceGameLauncher.init(SpaceGameLauncher.java:180)
+	at com.spacegame.SpaceGameLauncher.main(SpaceGameLauncher.java:155)
+[32m[0m[2025-11-14 08:44:56.198] [INFO] INFO: Cleaning up resources...[0m
+[32m[0m[2025-11-14 08:44:56.201] [INFO] LWJGL: Cleaned up native libraries from: /tmp/lwjgl-natives-1763109895930[0m
+[32m[0m[2025-11-14 08:44:56.202] [INFO] INFO: Cleanup complete. Game ended successfully.[0m
